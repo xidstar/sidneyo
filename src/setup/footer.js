@@ -1,6 +1,5 @@
 import React from 'react';
-import { FaRegEnvelope, FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
-import { SiNetlify } from "react-icons/si";
+import { FaRegEnvelope, FaLinkedin, FaGithub } from "react-icons/fa";
 import { Link } from 'react-router-dom';
 import Logo from './img/so-logo.png';
 
@@ -11,7 +10,7 @@ function Footer() {
   return (
     <footer>
       <div>
-        <Link to="/"><img src={Logo}></img></Link>
+        <Link to="/"><img src={Logo} alt=""></img></Link>
       </div>
       <div>
         <p>sidneyo, ©{newYear}</p>

@@ -14,7 +14,7 @@ const Navbar = () => {
 
     <nav className="top-nav container-fluid">
       <div className="container wrap logo">
-        <Link to="/"><img src={Logo}></img></Link>
+        <Link to="/"><img src={Logo} alt=""></img></Link>
         <button className="menu-icon" onClick={() => toggleMenu()}>
           {showMenu ? <CgClose /> : <CgMenuRight />}
         </button>
