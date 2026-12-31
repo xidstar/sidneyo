@@ -1197,7 +1197,8 @@ nav {
 
   .case-studies {
     position: relative;
-    padding: 100px 0;
+    padding-top: 100px;
+    margin-bottom: -20px;
     background-color: #f4f4f4;
 
     .section-header {
@@ -1313,6 +1314,41 @@ nav {
               }
           }
         }
+    }
+
+    &.apps {
+      padding-bottom: 0;
+      margin-bottom: -100px;
+      background: #fff;
+    }
+
+    .more-pjs {
+      display: block;
+      font-size: 1.2rem;
+      color: #fff;
+      background: #ff4d5a;
+      line-height: 1;
+      font-weight: bold;
+      padding: 18px 32px;
+      border-radius: 50px;
+      -webkit-transition: 0.3s;
+      transition: 0.3s;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      border: none;
+      max-width: 200px;
+      margin: 60px auto 0px;
+      text-align: center;
+      border: 1px solid #ff4d5a;
+
+      &:hover,
+      &:focus,
+      &:active {
+        color: #ff4d5a;
+        background: #fff;
+        cursor: pointer;
+        border: 1px solid #ff4d5a;
+      }
     }
   }
 

@@ -1,46 +1,31 @@
 import React from 'react';
 import projectsInfo from './ProjectsInfo';
 import Clouds from './clouds';
+import { HiOutlineArrowRight} from "react-icons/hi";
 
 const ProjectCards = () => {
   return (
-    <section id="pjs" className="pjs">
+    <section id="case-studies" className='case-studies apps'>
       <div className="pj-info">
-        <div className="category"><span>02</span> PROJECTS</div>
+        <div className="category"><span>02</span> APPS</div>
       </div>
-      <div className="section-header">
-        <h3>Sample Projects</h3>
-      </div>
-      <div className="pj-container">
-        {projectsInfo.map((pj, id) => {
-          // const newID = new Date().getTime().toString();
-          const { name, img, details, url, index } = pj;
-          return (
-            <a key={id} href={url} className="pj-card" target={url === '/' ? '' : '_blank'}>
-              <div key={index} className={`${name} col-card`}>
-                <img src={img} alt="" />
-                <div className="bottom">
-                  <div className="connections">
-                    <div className="connection facebook">
-                      <div className="icon"></div>
-                    </div>
-                    <div className="connection twitter">
-                      <div className="icon"></div>
-                    </div>
-                    <div className="connection behance">
-                      <div className="icon"></div>
-                    </div>
-                  </div>
-                  <div className="info">
-                    <div className="name">{name}</div>
-                    <div className="job">{details}</div>
-                  </div>
-                </div>
-                <div className="card-blur"></div>
-              </div>
-            </a>
-          )
-        })}
+      <div className="container case-study-container">
+        <ul>
+          {projectsInfo.map((pj, id) => {
+            const {category, name, url, description, index} = pj;
+
+            return (
+              <li key={id}>
+                <a href={url} key={index} target="_blank">
+                  <HiOutlineArrowRight />
+                  <h3>{category}</h3>
+                  <h4>{name}</h4>
+                  <p>{description}</p>
+                </a>
+              </li>
+            )
+          })}
+      </ul>
       </div>
       <a href="https://github.com/xidstar" target="_blank" className="more-pjs" aria-label="See more projects">See more</a>
       <Clouds />

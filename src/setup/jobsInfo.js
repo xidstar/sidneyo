@@ -1,13 +1,25 @@
 import puppet from './img/puppet.jpg'
 import tahzoo from './img/tahzoo.jpg'
 import bounteous from './img/bounteous.jpg'
+import fed from "./img/fed.jpg"
 
 const info = [
   {
     id: 1,
+    img: fed,
+    title: 'Frontend UI Developer',
+    dates: 'January 2023 - present',
+    duties: [
+      "Successfully developed and implemented a comprehensive and visually appealing dashboard that provided users with a centralized hub for accessing and managing critical information. Through thoughtful design choices and meticulous attention to detail, I ensured an efficient and seamless user experience, resulting in increased productivity and overall user satisfaction.",
+      "Implemented a responsive design strategy for a mobile application, optimizing the user experience across various devices and screen sizes, successfully enhancing the application's accessibility and usability, resulting in increased user engagement."
+    ],
+    company: 'Federal Contractor'
+  },
+  {
+    id: 2,
     img: puppet,
     title: 'Web Developer',
-    dates: 'January 2022 - present',
+    dates: 'January 2022 - November 2022',
     duties: [
       "Formulated and implemented improvements on cleanup processes and performance, minimizing downtime by 10%.",
       "Collaborated with project managers and creative teams to deliver original, efficient solutions.",
@@ -16,7 +28,7 @@ const info = [
     company: 'Puppet'
   },
   {
-    id: 2,
+    id: 3,
     img: tahzoo,
     title: 'Front End Developer',
     dates: 'October 2020 - January 2022',
@@ -28,7 +40,7 @@ const info = [
     company: 'Tahzoo'
   },
   {
-    id: 3,
+    id: 4,
     img: bounteous,
     title: 'Front End Developer',
     dates: 'August 2018 - October 2020',

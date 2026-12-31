@@ -8,7 +8,7 @@ const CaseStudies = () => {
   return (
     <section id="case-studies" className='case-studies'>
       <div className="pj-info">
-        <div className="category"><span>01</span> RECENT WORKS</div>
+        <div className="category"><span>01</span> WEBSITES</div>
       </div>
 
       <WorkBg />

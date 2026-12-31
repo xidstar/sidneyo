@@ -15,7 +15,7 @@ function About() {
       <AboutMe />
       <Cards />
       <Timeline />
-      <Skillset />
+      {/* <Skillset /> */}
       <Footer />
     </section>
   )
