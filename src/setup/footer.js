@@ -17,13 +17,13 @@ function Footer() {
         <p>sidneyo, ©{newYear}</p>
       </div>
       <div>
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sidneyo254@gmail.com" target="_blank">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sidneyo254@gmail.com" target="_blank" rel="noreferrer">
           <FaRegEnvelope />
         </a>
-        <a href="https://www.linkedin.com/in/sidney-oluoch" target="_blank">
+        <a href="https://www.linkedin.com/in/sidney-oluoch" target="_blank" rel="noreferrer">
           <FaLinkedin />
         </a>
-        <a href="https://github.com/xidstar" target="_blank">
+        <a href="https://github.com/xidstar" target="_blank" rel="noreferrer">
           <FaGithub />
         </a>
       </div>

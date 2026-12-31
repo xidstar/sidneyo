@@ -16,7 +16,7 @@ const ProjectCards = () => {
 
             return (
               <li key={id}>
-                <a href={url} key={index} target="_blank">
+                <a href={url} key={index} target="_blank" rel="noreferrer">
                   <HiOutlineArrowRight />
                   <h3>{category}</h3>
                   <h4>{name}</h4>
@@ -27,7 +27,7 @@ const ProjectCards = () => {
           })}
       </ul>
       </div>
-      <a href="https://github.com/xidstar" target="_blank" className="more-pjs" aria-label="See more projects">See more</a>
+      <a href="https://github.com/xidstar" target="_blank" className="more-pjs" aria-label="See more projects" rel="noreferrer">See more</a>
       <Clouds />
     </section>
   )

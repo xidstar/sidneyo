@@ -16,10 +16,10 @@ const Modal = () => {
             <ContactForm />
             <span></span>
             <div className="social">
-            <a href="https://www.linkedin.com/in/sidney-oluoch" target="_blank"><TiSocialLinkedin /></a>
-            <a href="https://github.com/xidstar" target="_blank"><TiSocialGithub /></a>
-            <a href="https://www.instagram.com/xidstar/" target="_blank"><TiSocialInstagram /></a>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sidneyo254@gmail.com" target="_blank"><FaRegEnvelope /></a>
+            <a href="https://www.linkedin.com/in/sidney-oluoch" target="_blank" rel="noreferrer"><TiSocialLinkedin /></a>
+            <a href="https://github.com/xidstar" target="_blank" rel="noreferrer"><TiSocialGithub /></a>
+            <a href="https://www.instagram.com/xidstar/" target="_blank" rel="noreferrer"><TiSocialInstagram /></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sidneyo254@gmail.com" target="_blank" rel="noreferrer"><FaRegEnvelope /></a>
           </div>
           </div>
           

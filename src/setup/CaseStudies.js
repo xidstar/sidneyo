@@ -24,7 +24,7 @@ const CaseStudies = () => {
 
             return (
               <li key={id}>
-                <a href={url} key={index} target="_blank">
+                <a href={url} key={index} target="_blank" rel="noreferrer">
                   <HiOutlineArrowRight />
                   <h3>{category}</h3>
                   <h4>{name}</h4>

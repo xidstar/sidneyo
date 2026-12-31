@@ -14,7 +14,7 @@ function LetsTalk() {
       <div className="container">
         <h3>Ready for your next project?</h3>
         <div className="talk">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sidneyo254@gmail.com" target="_blank">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sidneyo254@gmail.com" target="_blank" rel="noreferrer">
             <span>Let's Talk<BsBoxArrowInUpRight/></span>
             <span>Let's Talk<BsBoxArrowInUpRight/></span>
           </a>
