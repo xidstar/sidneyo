@@ -2,7 +2,6 @@ import React from 'react';
 import { useGlobalContext } from './context'
 import { TiTimes, TiSocialInstagram, TiSocialGithub, TiSocialLinkedin } from "react-icons/ti";
 import { FaRegEnvelope } from "react-icons/fa";
-import { SiNetlify } from "react-icons/si";
 import ContactForm from './ContactForm';
 
 const Modal = () => {
