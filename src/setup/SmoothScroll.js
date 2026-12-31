@@ -1,4 +1,4 @@
-import { useRef, useEffect } from "react";
+import { useEffect } from "react";
 import Scrollbar from 'smooth-scrollbar';
 
 
