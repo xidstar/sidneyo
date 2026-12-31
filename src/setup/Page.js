@@ -5,7 +5,7 @@ const Page = ({ pageId, title, description, cta, aria, page, id }) => {
   const { openModal } = useGlobalContext();
 
   return (
-    <article id={`#${pageId}`}>
+    <article id={pageId}>
       <div className="container">
         <div className="text-container home-text">
           <h3>{title}</h3>

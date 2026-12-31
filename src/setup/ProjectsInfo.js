@@ -3,7 +3,7 @@ const projectsInfo = [
   {
     category: 'App',
     name: '3D Portfolio',
-    url: 'https://sidneyo.netlify.app/',
+    url: 'https://sidneyo-studio.netlify.app/',
     description: "ThreeJS experimental site",
   },
   {

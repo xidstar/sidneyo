@@ -1,4 +1,5 @@
-// import React from 'react';
+import { Link } from 'react-router-dom';
+import Resume from './img/Sidney-Oluoch-resume.pdf';
 import { BsChevronDown } from "react-icons/bs";
 import moonlight from './img/moonlight_m.svg';
 import cloud1 from './img/cloud1.svg';
@@ -32,7 +33,11 @@ const Landing = () => {
             <span className="animate__animated animate__bounceInLeft"></span>
             <span className="animate__animated animate__bounceInLeft"></span>
           </div>
-          <p>Creative Developer / <br /> Passionately Curious...</p>
+          <p>Front end developer in Maryland. <br /> I build interactive, accessible websites.</p>
+          <div className="hero-actions">
+            <Link to="/projects">View my work</Link>
+            <a href={Resume} target="_blank" rel="noreferrer">Read my résumé</a>
+          </div>
         </div>
       </div>
 

@@ -555,7 +555,7 @@ nav {
 
       &:nth-child(2) {
         .img-wrapper {
-          background: url("./img/projects-2.png") no-repeat center;
+          background: url("./img/projects-2.webp") no-repeat center;
         }
       }
 
@@ -1173,7 +1173,7 @@ nav {
       background: url("./img/about.jpg") no-repeat center;
     }
     &.projects {
-      background: url("./img/projects-2.png") no-repeat center;
+      background: url("./img/projects-2.webp") no-repeat center;
     }
 
     .overlay {
@@ -2182,3 +2182,8 @@ footer {
     padding: 20px 0;
   }
 }
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1.5rem;
+  a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 6px; padding: .5rem 0; } }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #ffbf47 !important; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

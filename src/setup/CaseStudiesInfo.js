@@ -3,7 +3,7 @@ const caseStudiesInfo = [
     category: 'Website',
     name: 'LenelS2',
     url: 'https://www.lenels2.com/en/us/',
-    description: "New LenelS2 website built using re-used componets from the parent company's website - Carrier.",
+    description: "New LenelS2 website built by reusing components from the parent company's website - Carrier.",
   },
   {
     category: 'Website',

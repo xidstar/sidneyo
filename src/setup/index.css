@@ -519,7 +519,7 @@ nav .global-nav ul li a:hover:after, nav .global-nav ul li a:focus:after, nav .g
   }
 }
 .star-bg .wrapper article:nth-child(2) .img-wrapper {
-  background: url("./img/projects-2.png") no-repeat center;
+  background: url("./img/projects-2.webp") no-repeat center;
 }
 .star-bg .wrapper article:nth-child(3) .img-wrapper {
   background: url("./img/about.jpg") no-repeat center;
@@ -1083,7 +1083,7 @@ nav .global-nav ul li a:hover:after, nav .global-nav ul li a:focus:after, nav .g
   background: url("./img/about.jpg") no-repeat center;
 }
 .subpage .text-right.projects {
-  background: url("./img/projects-2.png") no-repeat center;
+  background: url("./img/projects-2.webp") no-repeat center;
 }
 .subpage .text-right .overlay {
   position: absolute;

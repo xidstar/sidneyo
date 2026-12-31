@@ -1,8 +1,8 @@
 import { HiOutlineCode, HiOutlinePencil } from "react-icons/hi";
 import { GrPaint } from "react-icons/gr";
-import dev from './img/dev.gif';
-import collaborate from './img/collaborate.gif';
-import custom from './img/custom-art.gif';
+import dev from './img/dev.webp';
+import collaborate from './img/collaborate.webp';
+import custom from './img/custom-art.webp';
 
 const cardInfo = [
   {

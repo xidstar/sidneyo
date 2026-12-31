@@ -8,15 +8,15 @@ const ContactForm = () => {
     >
       <label>
         <p>Full name:</p>
-        <input type="name" name="name" required></input>
+        <input type="text" autoComplete="name" name="name" required></input>
       </label>
       <label>
         <p>Email:</p>
-        <input type="email" name="_replyto" required></input>
+        <input type="email" autoComplete="email" name="_replyto" required></input>
       </label>
       <label>
-        <p>Phone #:</p>
-        <input type="phone" name="phone" required></input>
+        <p>Phone (optional):</p>
+        <input type="tel" name="phone" autoComplete="tel"></input>
       </label>
       <label>
         <p>Message:</p>

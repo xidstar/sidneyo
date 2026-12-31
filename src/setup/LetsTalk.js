@@ -1,5 +1,5 @@
 import React from "react";
-import { HiOutlineArrowLeft, HiChevronRight } from "react-icons/hi";
+import { HiOutlineArrowLeft } from "react-icons/hi";
 import { BsBoxArrowInUpRight } from "react-icons/bs";
 
 

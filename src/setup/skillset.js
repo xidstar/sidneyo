@@ -20,7 +20,7 @@ function SKillset() {
             <div className="col">
               <ul>
                 {skills.map((skill, index) => {
-                  const { logo, name, level } = skill;
+                  const { logo, name } = skill;
                   return (
                     <li key={index} >
                       <div className="logo">
@@ -29,10 +29,6 @@ function SKillset() {
                       <div className="progress-text">
                         <div className="logo-title">
                           <h4>{name}</h4>
-                          <p>{level}%</p>
-                        </div>
-                        <div className="bar">
-                          <div className="bar-progress" style={{ width: `${level}%` }}></div>
                         </div>
                       </div>
                     </li>

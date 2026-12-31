@@ -11,7 +11,7 @@ function Cards() {
         <div className="container">
           <div className="services">
             {cards.map((card, index) => {
-              const { logo, img, heading, text } = card;
+              const { img, heading, text } = card;
               return (
                 <div className="row">
                     <div className="text">
