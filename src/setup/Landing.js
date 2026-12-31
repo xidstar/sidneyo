@@ -34,10 +34,6 @@ const Landing = () => {
             <span className="animate__animated animate__bounceInLeft"></span>
           </div>
           <p>Front end developer... <br /> I build interactive, accessible websites.</p>
-          <div className="hero-actions">
-            <Link to="/projects">View my work</Link>
-            <a href={Resume} target="_blank" rel="noreferrer">Read my résumé</a>
-          </div>
         </div>
       </div>
 
